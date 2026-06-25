@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-This project is a **secure coding review** completed for the Cybersecurity Portfolio Project. It reviews a deliberately vulnerable Python web application, identifies common security weaknesses, and provides a corrected secure version of the application.
+This project is a **secure coding review**. It reviews a deliberately vulnerable Python web application, identifies common security weaknesses, and provides a corrected secure version of the application.
 
 The project demonstrates both manual security review and static analysis using Bandit. It focuses on secure development principles that are relevant to real software engineering and application security work.
 
@@ -84,8 +84,6 @@ bandit -r secure_app -c bandit.yaml
 
 ## Project Scope Mapping
 
-This project satisfies Task 3 requirements by:
-
 - Selecting Python as the reviewed language
 - Auditing a vulnerable application
 - Using manual inspection and Bandit static analysis
@@ -95,4 +93,3 @@ This project satisfies Task 3 requirements by:
 ## Author
 
 Riza Khan 
-Cybersecurity Portfolio Project
